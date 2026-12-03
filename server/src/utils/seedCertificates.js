@@ -221,14 +221,49 @@ const seedCertificates = async () => {
         studentName: 'MD. ISRAR ALAM',
         courseName: 'Diploma in Industrial Instrumentation',
         issueDate: new Date('2025-08-20'),
-      }
+      },
+
+      {
+        certificateNumber: 'ITA/2/22-24/32',
+        studentName: 'MD. SHAHNAWAZ ALAM',
+        courseName: 'Diploma in Industrial Instrumentation',
+        issueDate: new Date('2024-09-15'),
+      },
+
+      {
+        certificateNumber: 'ITA/26/24-25/51',
+        studentName: 'WAHID ABBAS KHAN',
+        courseName: 'Diploma in Industrial Instrumentation',
+        issueDate: new Date('2025-12-30'),
+      },
+
+      {
+        certificateNumber: 'ITA/26/25-26/52',
+        studentName: 'MD DANISH KHAN',
+        courseName: 'Diploma in Industrial Instrumentation',
+        issueDate: new Date('2026-06-30'),
+      },
+
+      {
+        certificateNumber: 'ITA/26/25-26/53',
+        studentName: 'MOHAMMAD SALIEM NOMANI ',
+        courseName: 'Diploma in Industrial Instrumentation',
+        issueDate: new Date('2026-06-30'),
+      },
 
     ];
 
-    await Certificate.deleteMany({});
-    await Certificate.insertMany(sampleCertificates);
+    await Certificate.bulkWrite(
+      sampleCertificates.map((certificate) => ({
+        updateOne: {
+          filter: { certificateNumber: certificate.certificateNumber },
+          update: { $set: certificate },
+          upsert: true,
+        },
+      }))
+    );
 
-    console.log('Sample certificates inserted.');
+    console.log('Sample certificates seeded.');
     process.exit(0);
   } catch (error) {
     console.error('Failed to seed certificates:', error.message);
