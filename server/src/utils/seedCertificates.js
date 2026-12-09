@@ -263,6 +263,10 @@ const seedCertificates = async () => {
       }))
     );
 
+    await Certificate.deleteOne({
+      certificateNumber: 'ITA/26/25-26/52',
+    });
+
     console.log('Sample certificates seeded.');
     process.exit(0);
   } catch (error) {
