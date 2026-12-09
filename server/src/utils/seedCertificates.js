@@ -238,10 +238,10 @@ const seedCertificates = async () => {
       },
 
       {
-        certificateNumber: 'ITA/26/25-26/52',
+        certificateNumber: 'ITA/26/21-22/A001',
         studentName: 'MD DANISH KHAN',
         courseName: 'Diploma in Industrial Instrumentation',
-        issueDate: new Date('2026-06-30'),
+        issueDate: new Date('2022-06-30'),
       },
 
       {
