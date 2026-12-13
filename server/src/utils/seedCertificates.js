@@ -251,6 +251,20 @@ const seedCertificates = async () => {
         issueDate: new Date('2026-06-30'),
       },
 
+      {
+        certificateNumber: 'ITA/21/24-25/D001',
+        studentName: 'MOZAMMIL AFZAL',
+        courseName: 'Diploma in Industrial Instrumentation',
+        issueDate: new Date('2025-09-01'),
+      },
+
+      {
+        certificateNumber: 'ITA/21/25-26/E001',
+        studentName: 'SALMAN ALAM',
+        courseName: 'Diploma in Industrial Instrumentation',
+        issueDate: new Date('2026-09-01'),
+      },
+
     ];
 
     await Certificate.bulkWrite(
