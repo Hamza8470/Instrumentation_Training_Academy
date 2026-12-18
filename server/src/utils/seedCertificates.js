@@ -265,6 +265,27 @@ const seedCertificates = async () => {
         issueDate: new Date('2026-09-01'),
       },
 
+      {
+        certificateNumber: 'ITA/25/22-23/43',
+        studentName: 'MD EHASHAM ',
+        courseName: 'Diploma in Industrial Instrumentation',
+        issueDate: new Date('2023-09-01'),
+      },
+
+      {
+        certificateNumber: 'ITA/21/21-22/A002',
+        studentName: 'MD SHAHBAZUL HAQUE',
+        courseName: 'Diploma in Industrial Instrumentation',
+        issueDate: new Date('2022-09-01'),
+      },
+      {
+
+        certificateNumber: 'ITA/21/22-22/B027',
+        studentName: 'MD SHAHBAZUL HAQUE',
+        courseName: 'QA/QC Inspector- Instrumentation',
+        issueDate: new Date('2022-12-30'),
+      }
+
     ];
 
     await Certificate.bulkWrite(
