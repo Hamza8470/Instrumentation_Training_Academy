@@ -279,6 +279,24 @@ const seedCertificates = async () => {
         issueDate: new Date('2022-09-01'),
       },
       {
+        certificateNumber: 'ITA/21/21-22/A003',
+        studentName: 'VIVEK KUMAR',
+        courseName: 'Diploma in Industrial Instrumentation',
+        issueDate: new Date('2022-09-01'),
+      },
+      {
+        certificateNumber: 'ITA/21/22-23/B001',
+        studentName: 'DINANATH KUMAR',
+        courseName: 'Diploma in Industrial Instrumentation',
+        issueDate: new Date('2023-09-01'),
+      },
+      {
+        certificateNumber: 'ITA/21/24-25/D002',
+        studentName: 'AVINASH KUMAR',
+        courseName: 'Diploma in Industrial Instrumentation',
+        issueDate: new Date('2025-09-01'),
+      },
+      {
 
         certificateNumber: 'ITA/21/22-22/B027',
         studentName: 'MD SHAHBAZUL HAQUE',
